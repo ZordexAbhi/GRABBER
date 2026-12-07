@@ -1,0 +1,4 @@
+<resources>
+    <style name="Theme.Grabber" parent="android:Theme.DeviceDefault.NoActionBar" />
+    <color name="ic_launcher_background">#5B3FD9</color>
+</resources>
